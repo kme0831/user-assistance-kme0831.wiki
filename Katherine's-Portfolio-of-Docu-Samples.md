@@ -13,4 +13,4 @@ Example:
 | Task | Use it to provide instructional information, answering the question "How to do this?" | 
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![image](https://github.com/kme0831/user-assistance-kme0831/blob/main/IMG_6477%20(2).jpeg)
+![Cathedral](https://github.com/kme0831/user-assistance-kme0831/blob/main/IMG_6477%20(2).jpeg)
